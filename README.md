@@ -1,6 +1,6 @@
 # Kamal Yaser (كمال ياسر)
 
-I teach Quran and tajweed in Arabic, German and English, and I build open Quranic datasets, NVDA screen reader add-ons and tools for digitizing Arabic books. I build them with AI coding agents.
+I teach Quran and tajweed in Arabic, German and English, and I build open Quranic datasets, NVDA screen reader add-ons and tools for digitizing Arabic books. I am blind and use NVDA every day. I build these projects with AI coding agents.
 
 ## Quranic data
 
