@@ -5,7 +5,6 @@ I teach Quran and tajweed in Arabic, German and English, and I build open Qurani
 ## Quranic data
 
 - **[Nur al-Bayan dataset](https://github.com/kamalyaser31/nur-albayan-dataset)**: the Nur al-Bayan reading primer as Unicode data that keeps the printed book's text, vowel marks and letter colours. Every card has a stable ID. It includes a HarfBuzz and SVG renderer, and a package for embedding cards in other sites. [Open the live viewer](https://kamalyaser31.github.io/nur-albayan-dataset/viewer/).
-- **[Tafsir al-Muharrar dataset](https://github.com/kamalyaser31/tafsir-al-muharrar-dataset)**: the Tafsir al-Muharrar encyclopedia by Dorar.net as structured JSON, one file for each of the 114 surahs.
 - **[Minshawi teaching mushaf](https://github.com/kamalyaser31/minshawi)**: verse-by-verse audio for all 6,236 verses, with children repeating after Sheikh al-Minshawi. It is built on his second radio recitation (1965).
 - **Quran reflections in JSON**: two Arabic books linked to verse references, [Afyaa al-Wahy](https://github.com/kamalyaser31/afyaa-al-wahy-json) and [Messages from the Quran](https://github.com/kamalyaser31/quran-messages-book-json).
 
